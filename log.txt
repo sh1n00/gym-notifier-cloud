@@ -7774,3 +7774,4 @@ Call log:
 2026-11-29 07:33:44 JST	site busy: gave up this run (データセンターIPが弾かれている可能性)。通知なし・状態保持
 2026-11-29 07:50:21 JST	slots=788 avail=17 notified=0
 2026-11-29 08:06:58 JST	slots=788 avail=16 notified=0
+2026-11-29 11:52:16 JST	slots=788 avail=14 notified=1
