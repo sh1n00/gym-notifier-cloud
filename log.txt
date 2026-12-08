@@ -7976,3 +7976,16 @@ Call log:
 2026-12-08 13:44:27 JST	[debug] body: ただいま大変混みあっています。 しばらく時間をおいてから再度アクセスしてください。 
 2026-12-08 13:44:27 JST	site busy page returned (attempt 2/4)
 2026-12-08 13:46:50 JST	slots=1264 avail=10 notified=0
+2026-12-08 14:04:38 JST	[debug] url=https://g-kyoto.growone.net/eshisetsu/yoyaku/CalendarStatusBrowser.cgi title= grids=0 startDate=False facCbs=0
+2026-12-08 14:04:38 JST	[debug] body: ただいま大変混みあっています。 しばらく時間をおいてから再度アクセスしてください。 
+2026-12-08 14:04:39 JST	site busy page returned (attempt 1/4)
+2026-12-08 14:08:03 JST	[debug] url=https://g-kyoto.growone.net/eshisetsu/yoyaku/CalendarStatusBrowser.cgi title= grids=0 startDate=False facCbs=0
+2026-12-08 14:08:03 JST	[debug] body: ただいま大変混みあっています。 しばらく時間をおいてから再度アクセスしてください。 
+2026-12-08 14:08:03 JST	site busy page returned (attempt 2/4)
+2026-12-08 14:11:42 JST	[debug] url=https://g-kyoto.growone.net/eshisetsu/yoyaku/CalendarStatusBrowser.cgi title= grids=0 startDate=False facCbs=0
+2026-12-08 14:11:42 JST	[debug] body: ただいま大変混みあっています。 しばらく時間をおいてから再度アクセスしてください。 
+2026-12-08 14:11:42 JST	site busy page returned (attempt 3/4)
+2026-12-08 14:14:54 JST	[debug] url=https://g-kyoto.growone.net/eshisetsu/yoyaku/CalendarStatusBrowser.cgi title= grids=0 startDate=False facCbs=0
+2026-12-08 14:14:54 JST	[debug] body: ただいま大変混みあっています。 しばらく時間をおいてから再度アクセスしてください。 
+2026-12-08 14:14:54 JST	site busy page returned (attempt 4/4)
+2026-12-08 14:14:54 JST	site busy: gave up this run (データセンターIPが弾かれている可能性)。通知なし・状態保持
