@@ -8045,3 +8045,10 @@ Call log:
 2026-12-12 14:52:15 JST	[debug] body: ただいま大変混みあっています。 しばらく時間をおいてから再度アクセスしてください。 
 2026-12-12 14:52:15 JST	site busy page returned (attempt 4/4)
 2026-12-12 14:52:15 JST	site busy: gave up this run (データセンターIPが弾かれている可能性)。通知なし・状態保持
+2026-12-12 15:10:02 JST	[debug] url=https://g-kyoto.growone.net/eshisetsu/yoyaku/CalendarStatusBrowser.cgi title= grids=0 startDate=False facCbs=0
+2026-12-12 15:10:02 JST	[debug] body: ただいま大変混みあっています。 しばらく時間をおいてから再度アクセスしてください。 
+2026-12-12 15:10:02 JST	site busy page returned (attempt 1/4)
+2026-12-12 15:13:42 JST	[debug] url=https://g-kyoto.growone.net/eshisetsu/yoyaku/CalendarStatusBrowser.cgi title= grids=0 startDate=False facCbs=0
+2026-12-12 15:13:42 JST	[debug] body: ただいま大変混みあっています。 しばらく時間をおいてから再度アクセスしてください。 
+2026-12-12 15:13:42 JST	site busy page returned (attempt 2/4)
+2026-12-12 15:16:00 JST	slots=1376 avail=7 notified=0
