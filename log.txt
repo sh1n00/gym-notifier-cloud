@@ -8066,3 +8066,10 @@ Call log:
 2026-12-13 05:36:03 JST	site busy page returned (attempt 4/4)
 2026-12-13 05:36:03 JST	site busy: gave up this run (データセンターIPが弾かれている可能性)。通知なし・状態保持
 2026-12-13 05:52:51 JST	slots=1376 avail=8 notified=3
+2026-12-13 06:10:16 JST	[debug] url=https://g-kyoto.growone.net/eshisetsu/yoyaku/ShisetsuMultiSelect.cgi title= grids=0 startDate=False facCbs=0
+2026-12-13 06:10:16 JST	[debug] body: ただいま大変混みあっています。 しばらく時間をおいてから再度アクセスしてください。 
+2026-12-13 06:10:16 JST	site busy page returned (attempt 1/4)
+2026-12-13 06:13:36 JST	[debug] url=https://g-kyoto.growone.net/eshisetsu/yoyaku/CalendarStatusBrowser.cgi title= grids=0 startDate=False facCbs=0
+2026-12-13 06:13:36 JST	[debug] body: ただいま大変混みあっています。 しばらく時間をおいてから再度アクセスしてください。 
+2026-12-13 06:13:36 JST	site busy page returned (attempt 2/4)
+2026-12-13 06:16:53 JST	slots=1376 avail=34 notified=26
