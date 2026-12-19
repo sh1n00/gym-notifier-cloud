@@ -8235,3 +8235,10 @@ Call log:
 2026-12-19 13:29:16 JST	slots=1286 avail=17 notified=0
 2026-12-19 18:51:36 JST	slots=1286 avail=17 notified=2
 2026-12-19 19:08:18 JST	slots=1286 avail=17 notified=0
+2026-12-19 19:26:07 JST	[debug] url=https://g-kyoto.growone.net/eshisetsu/yoyaku/CalendarStatusBrowser.cgi title= grids=0 startDate=False facCbs=0
+2026-12-19 19:26:07 JST	[debug] body: ただいま大変混みあっています。 しばらく時間をおいてから再度アクセスしてください。 
+2026-12-19 19:26:07 JST	site busy page returned (attempt 1/4)
+2026-12-19 19:29:24 JST	[debug] url=https://g-kyoto.growone.net/eshisetsu/yoyaku/CalendarStatusBrowser.cgi title= grids=0 startDate=False facCbs=0
+2026-12-19 19:29:24 JST	[debug] body: ただいま大変混みあっています。 しばらく時間をおいてから再度アクセスしてください。 
+2026-12-19 19:29:24 JST	site busy page returned (attempt 2/4)
+2026-12-19 19:31:53 JST	slots=1286 avail=17 notified=0
