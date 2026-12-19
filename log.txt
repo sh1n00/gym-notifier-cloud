@@ -8244,3 +8244,13 @@ Call log:
 2026-12-19 19:31:53 JST	slots=1286 avail=17 notified=0
 2026-12-19 19:48:33 JST	slots=1286 avail=16 notified=0
 2026-12-20 05:16:32 JST	slots=1218 avail=19 notified=3
+2026-12-20 07:46:38 JST	[debug] url=https://g-kyoto.growone.net/eshisetsu/yoyaku/CalendarStatusBrowser.cgi title= grids=0 startDate=False facCbs=0
+2026-12-20 07:46:38 JST	[debug] body: ただいま大変混みあっています。 しばらく時間をおいてから再度アクセスしてください。 
+2026-12-20 07:46:38 JST	site busy page returned (attempt 1/4)
+2026-12-20 07:49:51 JST	[debug] url=https://g-kyoto.growone.net/eshisetsu/yoyaku/CalendarStatusBrowser.cgi title= grids=0 startDate=False facCbs=0
+2026-12-20 07:49:51 JST	[debug] body: ただいま大変混みあっています。 しばらく時間をおいてから再度アクセスしてください。 
+2026-12-20 07:49:51 JST	site busy page returned (attempt 2/4)
+2026-12-20 07:53:03 JST	[debug] url=https://g-kyoto.growone.net/eshisetsu/yoyaku/CalendarStatusBrowser.cgi title= grids=0 startDate=False facCbs=0
+2026-12-20 07:53:03 JST	[debug] body: ただいま大変混みあっています。 しばらく時間をおいてから再度アクセスしてください。 
+2026-12-20 07:53:03 JST	site busy page returned (attempt 3/4)
+2026-12-20 07:55:35 JST	slots=1218 avail=19 notified=0
