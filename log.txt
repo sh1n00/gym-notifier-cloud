@@ -8276,3 +8276,4 @@ Call log:
 2026-12-20 11:41:52 JST	[debug] body: ただいま大変混みあっています。 しばらく時間をおいてから再度アクセスしてください。 
 2026-12-20 11:41:52 JST	site busy page returned (attempt 1/4)
 2026-12-20 11:44:08 JST	slots=1218 avail=21 notified=0
+2026-12-20 16:32:26 JST	slots=1218 avail=20 notified=1
