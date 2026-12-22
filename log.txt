@@ -8340,3 +8340,4 @@ Call log:
 2026-12-22 10:51:17 JST	[debug] body: ただいま大変混みあっています。 しばらく時間をおいてから再度アクセスしてください。 
 2026-12-22 10:51:17 JST	site busy page returned (attempt 4/4)
 2026-12-22 10:51:17 JST	site busy: gave up this run (データセンターIPが弾かれている可能性)。通知なし・状態保持
+2026-12-22 11:08:00 JST	slots=1095 avail=13 notified=3
