@@ -8360,3 +8360,7 @@ Call log:
 2026-12-22 17:55:40 JST	site busy page returned (attempt 2/4)
 2026-12-22 17:58:12 JST	slots=1095 avail=11 notified=0
 2026-12-22 18:14:49 JST	slots=1095 avail=11 notified=0
+2026-12-22 18:32:36 JST	[debug] url=https://g-kyoto.growone.net/eshisetsu/yoyaku/CalendarStatusBrowser.cgi title= grids=0 startDate=False facCbs=0
+2026-12-22 18:32:36 JST	[debug] body: ただいま大変混みあっています。 しばらく時間をおいてから再度アクセスしてください。 
+2026-12-22 18:32:36 JST	site busy page returned (attempt 1/4)
+2026-12-22 18:34:55 JST	slots=1095 avail=11 notified=0
