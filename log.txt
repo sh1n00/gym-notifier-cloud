@@ -8427,3 +8427,10 @@ Call log:
 2026-12-25 19:06:52 JST	slots=1062 avail=8 notified=0
 2026-12-25 19:23:40 JST	slots=1062 avail=8 notified=0
 2026-12-25 19:40:18 JST	slots=1062 avail=8 notified=0
+2026-12-26 06:52:49 JST	[debug] url=https://g-kyoto.growone.net/eshisetsu/yoyaku/CalendarStatusBrowser.cgi title= grids=0 startDate=False facCbs=0
+2026-12-26 06:52:49 JST	[debug] body: ただいま大変混みあっています。 しばらく時間をおいてから再度アクセスしてください。 
+2026-12-26 06:52:49 JST	site busy page returned (attempt 1/4)
+2026-12-26 06:55:58 JST	[debug] url=https://g-kyoto.growone.net/eshisetsu/yoyaku/CalendarStatusBrowser.cgi title= grids=0 startDate=False facCbs=0
+2026-12-26 06:55:58 JST	[debug] body: ただいま大変混みあっています。 しばらく時間をおいてから再度アクセスしてください。 
+2026-12-26 06:55:58 JST	site busy page returned (attempt 2/4)
+2026-12-26 06:58:06 JST	slots=1128 avail=7 notified=1
