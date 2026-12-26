@@ -8449,3 +8449,4 @@ Call log:
 2026-12-26 07:59:50 JST	[debug] body: ただいま大変混みあっています。 しばらく時間をおいてから再度アクセスしてください。 
 2026-12-26 07:59:50 JST	site busy page returned (attempt 1/4)
 2026-12-26 08:01:59 JST	slots=1128 avail=7 notified=0
+2026-12-26 11:01:24 JST	slots=1128 avail=7 notified=0
