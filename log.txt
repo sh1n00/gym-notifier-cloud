@@ -8610,3 +8610,13 @@ Call log:
 2026-12-31 21:00:58 JST	slots=926 avail=7 notified=0
 2026-12-31 21:17:40 JST	slots=926 avail=7 notified=0
 2026-12-31 21:34:25 JST	slots=926 avail=7 notified=0
+2026-12-31 21:52:13 JST	[debug] url=https://g-kyoto.growone.net/eshisetsu/yoyaku/CalendarStatusBrowser.cgi title= grids=0 startDate=False facCbs=0
+2026-12-31 21:52:13 JST	[debug] body: ただいま大変混みあっています。 しばらく時間をおいてから再度アクセスしてください。 
+2026-12-31 21:52:13 JST	site busy page returned (attempt 1/4)
+2026-12-31 21:55:29 JST	[debug] url=https://g-kyoto.growone.net/eshisetsu/yoyaku/CalendarStatusBrowser.cgi title= grids=0 startDate=False facCbs=0
+2026-12-31 21:55:29 JST	[debug] body: ただいま大変混みあっています。 しばらく時間をおいてから再度アクセスしてください。 
+2026-12-31 21:55:29 JST	site busy page returned (attempt 2/4)
+2026-12-31 21:58:51 JST	[debug] url=https://g-kyoto.growone.net/eshisetsu/yoyaku/CalendarStatusBrowser.cgi title= grids=0 startDate=False facCbs=0
+2026-12-31 21:58:51 JST	[debug] body: ただいま大変混みあっています。 しばらく時間をおいてから再度アクセスしてください。 
+2026-12-31 21:58:52 JST	site busy page returned (attempt 3/4)
+2026-12-31 22:00:56 JST	slots=926 avail=7 notified=0
