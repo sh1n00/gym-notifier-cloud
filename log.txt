@@ -8608,3 +8608,4 @@ Call log:
 2026-12-31 20:58:36 JST	[debug] body: ただいま大変混みあっています。 しばらく時間をおいてから再度アクセスしてください。 
 2026-12-31 20:58:36 JST	site busy page returned (attempt 2/4)
 2026-12-31 21:00:58 JST	slots=926 avail=7 notified=0
+2026-12-31 21:17:40 JST	slots=926 avail=7 notified=0
